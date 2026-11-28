@@ -26613,7 +26613,28 @@
       "transliteration": "Ez a nevetés, magától jön.",
       "category": "Joy",
       "generated_at": "2026-11-28T17:14:34.299043"
+    },
+    {
+      "english": "Just one chance, take it now.",
+      "hungarian": "Csak egy esély, kapd el most.",
+      "transliteration": "Csak egy esély, kapd el most.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T22:38:30.338916"
+    },
+    {
+      "english": "Two cups, please, for both of us.",
+      "hungarian": "Két csésze kérünk, kettőnknek.",
+      "transliteration": "Két csésze kérünk, kettőnknek.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T22:38:30.338932"
+    },
+    {
+      "english": "Three steps, and you're at the door.",
+      "hungarian": "Három lépés, és ott a bejárat.",
+      "transliteration": "Három lépés, és ott a bejárat.",
+      "category": "Numbers",
+      "generated_at": "2026-11-28T22:38:30.338935"
     }
   ],
-  "last_updated": "2026-11-28T17:14:34.299045"
+  "last_updated": "2026-11-28T22:38:30.338937"
 }
