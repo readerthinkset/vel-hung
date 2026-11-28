@@ -26592,7 +26592,28 @@
       "transliteration": "Halas vagyok a mai segitseger t.",
       "category": "Gratitude",
       "generated_at": "2026-11-28T08:29:49.056846"
+    },
+    {
+      "english": "Joy is here with me, right now.",
+      "hungarian": "A jókedv most itt van velem.",
+      "transliteration": "A jókedv most itt van velem.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T17:14:34.299027"
+    },
+    {
+      "english": "I feel lighter, like something good.",
+      "hungarian": "Könnyebb vagyok, mintha jó történt volna.",
+      "transliteration": "Könnyebb vagyok, mintha jó történt volna.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T17:14:34.299041"
+    },
+    {
+      "english": "This laugh, it just comes naturally.",
+      "hungarian": "Ez a nevetés, magától jön.",
+      "transliteration": "Ez a nevetés, magától jön.",
+      "category": "Joy",
+      "generated_at": "2026-11-28T17:14:34.299043"
     }
   ],
-  "last_updated": "2026-11-28T08:29:49.056848"
+  "last_updated": "2026-11-28T17:14:34.299045"
 }
