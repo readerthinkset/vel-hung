@@ -26634,7 +26634,28 @@
       "transliteration": "Három lépés, és ott a bejárat.",
       "category": "Numbers",
       "generated_at": "2026-11-28T22:38:30.338935"
+    },
+    {
+      "english": "Could I try this in size S?",
+      "hungarian": "Megpróbálhatom ezt S-ben?",
+      "transliteration": "Megpróbálhatom ezt S-ben?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T08:00:02.647913"
+    },
+    {
+      "english": "Is there a discount on this today?",
+      "hungarian": "Ma van rá valami kedvezmény?",
+      "transliteration": "Ma van rá valami kedvezmény?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T08:00:02.647924"
+    },
+    {
+      "english": "Do you have it in black as well?",
+      "hungarian": "Megvan feketébe is?",
+      "transliteration": "Megvan feketébe is?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T08:00:02.647926"
     }
   ],
-  "last_updated": "2026-11-28T22:38:30.338937"
+  "last_updated": "2026-11-29T08:00:02.647928"
 }
