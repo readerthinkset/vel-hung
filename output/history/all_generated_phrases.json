@@ -26676,7 +26676,28 @@
       "transliteration": "Ez a szó jól beleillik.",
       "category": "Confidence",
       "generated_at": "2026-11-29T17:14:19.159340"
+    },
+    {
+      "english": "My uncle, always makes time for me.",
+      "hungarian": "A nagybátyám, mindig szakít rám időt.",
+      "transliteration": "NaGya-bacsa'ma, mindig saki't rám i'dőt",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T22:55:42.408804"
+    },
+    {
+      "english": "My aunt, brings cake on Sundays.",
+      "hungarian": "A nagynéném, vasárnap mindig hoz tortát.",
+      "transliteration": "NaGyéné'me, vasa'rnap mindig hoz torta't",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T22:55:42.408822"
+    },
+    {
+      "english": "My spouse, plans our weekend together.",
+      "hungarian": "A párom, együtt szervezi a hétvégét.",
+      "transliteration": "A pa'rom, eGyi'tt sërve'li a hétve'get",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T22:55:42.408823"
     }
   ],
-  "last_updated": "2026-11-29T17:14:19.159342"
+  "last_updated": "2026-11-29T22:55:42.408824"
 }
