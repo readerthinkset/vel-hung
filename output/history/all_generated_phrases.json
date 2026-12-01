@@ -26760,7 +26760,28 @@
       "transliteration": "Ha beakadsz, tarts egy kis szünetet.",
       "category": "Perseverance",
       "generated_at": "2026-12-01T07:22:49.288634"
+    },
+    {
+      "english": "Chat a little, even if unsure.",
+      "hungarian": "Csevegj egy kicsit, ha bizonytalan vagy.",
+      "transliteration": "Csev-egj e-gj kis-it, ha bi-zo-nyt-la-nul vagy",
+      "category": "Growth",
+      "generated_at": "2026-12-01T16:42:14.406088"
+    },
+    {
+      "english": "Say hi, then jump into a story.",
+      "hungarian": "Köszönj, aztán mesélj tovább bátran.",
+      "transliteration": "Köszönj, aztán me-sél-j to-vább bá-tran",
+      "category": "Growth",
+      "generated_at": "2026-12-01T16:42:14.406100"
+    },
+    {
+      "english": "Ask how it goes, and listen.",
+      "hungarian": "Megkérdezed, hogy hogy van, és figyelsz.",
+      "transliteration": "Meg-kér-de-zed, hogy ho-gyan van, és fi-gyelsz",
+      "category": "Growth",
+      "generated_at": "2026-12-01T16:42:14.406102"
     }
   ],
-  "last_updated": "2026-12-01T07:22:49.288635"
+  "last_updated": "2026-12-01T16:42:14.406105"
 }
