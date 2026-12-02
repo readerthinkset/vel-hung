@@ -26781,7 +26781,28 @@
       "transliteration": "Meg-kér-de-zed, hogy ho-gyan van, és fi-gyelsz",
       "category": "Growth",
       "generated_at": "2026-12-01T16:42:14.406102"
+    },
+    {
+      "english": "Turn on Bluetooth, pair your device.",
+      "hungarian": "Kapcsold be a Bluetooth-t, párosítsd a készüléket.",
+      "transliteration": "Kapcsold be a bluetooth-t, parositsd a keszuleket.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T06:14:50.054985"
+    },
+    {
+      "english": "Set a two-factor code for safety.",
+      "hungarian": "Állíts be kéttényezős kódot, a biztonságért.",
+      "transliteration": "Allits be kett-tenyezos kodot, a biztonsagert.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T06:14:50.054997"
+    },
+    {
+      "english": "We backed up your photos automatically.",
+      "hungarian": "Biztonsági másolatot készítettünk a fotóidról automatikusan.",
+      "transliteration": "Biztonsagi masolatot keszitettunk a fotorol automatikusan.",
+      "category": "Technology",
+      "generated_at": "2026-12-02T06:14:50.054999"
     }
   ],
-  "last_updated": "2026-12-01T16:42:14.406105"
+  "last_updated": "2026-12-02T06:14:50.055002"
 }
