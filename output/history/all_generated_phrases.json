@@ -26865,7 +26865,28 @@
       "transliteration": "Leppjunk egyet, aztán a kovetkezőt.",
       "category": "Kindness",
       "generated_at": "2026-12-03T10:45:30.516051"
+    },
+    {
+      "english": "Where did you get that leather jacket?",
+      "hungarian": "Hol vetted azt a bőrdzsekit?",
+      "transliteration": "Hol vette(d) azt a bőrdzsekit?",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T18:31:16.903258"
+    },
+    {
+      "english": "These sneakers are super comfortable today.",
+      "hungarian": "Ma ezek a tornacipők nagyon kényelmesek.",
+      "transliteration": "Ma ezek a tornacipők nagyon kényelmesek.",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T18:31:16.903269"
+    },
+    {
+      "english": "My scarf feels warm against my neck.",
+      "hungarian": "A sálam jól melegít a nyakamnál.",
+      "transliteration": "A sálam jól melegít a nyakamnál.",
+      "category": "Clothes",
+      "generated_at": "2026-12-03T18:31:16.903271"
     }
   ],
-  "last_updated": "2026-12-03T10:45:30.516052"
+  "last_updated": "2026-12-03T18:31:16.903273"
 }
