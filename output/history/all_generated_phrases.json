@@ -26928,7 +26928,28 @@
       "transliteration": "Mindig szakítunk időt egymásra",
       "category": "Friendship",
       "generated_at": "2026-12-04T17:29:18.889646"
+    },
+    {
+      "english": "Could I have a ham sandwich?",
+      "hungarian": "Kaphatok egy sonkás szendvicset?",
+      "transliteration": "Ka-pha-tok egy son-kás szen-dvi-cset?",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:34:24.838479"
+    },
+    {
+      "english": "That soup is really tasty, wow.",
+      "hungarian": "Ez a leves nagyon finom, tényleg.",
+      "transliteration": "Ezs a le-ves na-gyon fi-nom, tény-leg.",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:34:24.838492"
+    },
+    {
+      "english": "Please bring me a glass of water.",
+      "hungarian": "Hoznád nekem egy pohár vizet, kérlek?",
+      "transliteration": "Hoz-nád ne-kem egy po-hár vi-zet, kér-lek?",
+      "category": "Food",
+      "generated_at": "2026-12-04T23:34:24.838494"
     }
   ],
-  "last_updated": "2026-12-04T17:29:18.889647"
+  "last_updated": "2026-12-04T23:34:24.838495"
 }
