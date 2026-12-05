@@ -26949,7 +26949,28 @@
       "transliteration": "Hoz-nád ne-kem egy po-hár vi-zet, kér-lek?",
       "category": "Food",
       "generated_at": "2026-12-04T23:34:24.838494"
+    },
+    {
+      "english": "Stand steady, breathe easy, look forward.",
+      "hungarian": "Állj egyenesen, lélegezz könnyen, nézz előre.",
+      "transliteration": "Aálj egyenesen, lehelezz könnyen, nézz elöre.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T08:31:12.136707"
+    },
+    {
+      "english": "Relax, then square your stance.",
+      "hungarian": "Lazíts, aztán tedd rendbe a tartásod.",
+      "transliteration": "Lazíts, aztán tedd rendbe a tartásod.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T08:31:12.136721"
+    },
+    {
+      "english": "Let your weight settle, stay aware.",
+      "hungarian": "Hagyd, hogy leüljön a súlyod, figyelj.",
+      "transliteration": "Hagyd, hogy leüljön a súlyod, figyelj.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T08:31:12.136723"
     }
   ],
-  "last_updated": "2026-12-04T23:34:24.838495"
+  "last_updated": "2026-12-05T08:31:12.136724"
 }
