@@ -26970,7 +26970,28 @@
       "transliteration": "Hagyd, hogy leüljön a súlyod, figyelj.",
       "category": "Balance",
       "generated_at": "2026-12-05T08:31:12.136723"
+    },
+    {
+      "english": "Take a slow breath, and let go.",
+      "hungarian": "Vegyél egy lassú levegőt, és engedd el.",
+      "transliteration": "Vegyél egy lassú levegőt, és enge dd el.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T17:33:15.248645"
+    },
+    {
+      "english": "Relax your face, just for a moment.",
+      "hungarian": "Lazítsd el az arcod, egy pillanatra.",
+      "transliteration": "Lazítsd el az arcod, egy pi llanatra.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T17:33:15.248658"
+    },
+    {
+      "english": "Feel your body settle into the chair.",
+      "hungarian": "Érezd, ahogy belesimul a tested a székbe.",
+      "transliteration": "Ézedd, ahogy belesimul a te dol a székbe.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T17:33:15.248660"
     }
   ],
-  "last_updated": "2026-12-05T08:31:12.136724"
+  "last_updated": "2026-12-05T17:33:15.248662"
 }
