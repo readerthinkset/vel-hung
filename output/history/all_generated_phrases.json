@@ -27033,7 +27033,28 @@
       "transliteration": "Juharleve narancs, ma is elenk",
       "category": "Colors",
       "generated_at": "2026-12-06T08:16:25.949506"
+    },
+    {
+      "english": "Please, speak a little more slowly.",
+      "hungarian": "Kérlek, lassabban mondjad.",
+      "transliteration": "Kérlek, lassabban mondjad.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T17:29:59.029369"
+    },
+    {
+      "english": "Can you help me for a moment?",
+      "hungarian": "Tudsz segíteni egy kicsit?",
+      "transliteration": "Tudsz segíteni egy kicsit?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T17:29:59.029385"
+    },
+    {
+      "english": "I think I understand now.",
+      "hungarian": "Azt hiszem, most már értem.",
+      "transliteration": "Azt hiszem, most már értem.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T17:29:59.029387"
     }
   ],
-  "last_updated": "2026-12-06T08:16:25.949508"
+  "last_updated": "2026-12-06T17:29:59.029389"
 }
