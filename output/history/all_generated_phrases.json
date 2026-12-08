@@ -27159,7 +27159,28 @@
       "transliteration": "Szia, hogy állsz ma",
       "category": "Greetings",
       "generated_at": "2026-12-08T11:19:41.757144"
+    },
+    {
+      "english": "Wishing you a lovely holiday season.",
+      "hungarian": "Kívánok neked szép ünnepeket.",
+      "transliteration": "Kivanok neked szép ünnepeket.",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T20:57:25.363773"
+    },
+    {
+      "english": "May your family be safe and close.",
+      "hungarian": "Legyen a családod biztonságban, közel.",
+      "transliteration": "Legyen a családod biztonságban, közel.",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T20:57:25.363784"
+    },
+    {
+      "english": "Have fun, and take a well-deserved rest.",
+      "hungarian": "Jól szórakozz, és pihenj sokat.",
+      "transliteration": "Jól szórakozz, és pihenj sokat.",
+      "category": "Holidays",
+      "generated_at": "2026-12-08T20:57:25.363786"
     }
   ],
-  "last_updated": "2026-12-08T11:19:41.757147"
+  "last_updated": "2026-12-08T20:57:25.363788"
 }
