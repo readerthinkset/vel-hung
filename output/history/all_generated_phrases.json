@@ -27138,7 +27138,28 @@
       "transliteration": "Sajnálom, elveszett a pénztárcám.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-08T05:29:22.655350"
+    },
+    {
+      "english": "Hi! Let's start with something easy.",
+      "hungarian": "Szia! Kezdjünk valami könnyűvel.",
+      "transliteration": "Szia, kezgyünk valami könnyűvel",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T11:19:41.757127"
+    },
+    {
+      "english": "Hello, good to see you today!",
+      "hungarian": "Szia, örülök, hogy ma láttalak!",
+      "transliteration": "Szia, örülök, hogy ma lát- tak",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T11:19:41.757142"
+    },
+    {
+      "english": "Hey! How’s it going today?",
+      "hungarian": "Szia! Hogy állsz ma?",
+      "transliteration": "Szia, hogy állsz ma",
+      "category": "Greetings",
+      "generated_at": "2026-12-08T11:19:41.757144"
     }
   ],
-  "last_updated": "2026-12-08T05:29:22.655352"
+  "last_updated": "2026-12-08T11:19:41.757147"
 }
