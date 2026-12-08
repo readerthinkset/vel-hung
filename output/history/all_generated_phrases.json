@@ -27117,7 +27117,28 @@
       "transliteration": "Semm i gond, ez az ilyesmi tanulás",
       "category": "Wisdom",
       "generated_at": "2026-12-07T22:11:29.808391"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "hungarian": "Hol tudok jegyet venni?",
+      "transliteration": "Hol tudok jegyet venni?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T05:29:22.655334"
+    },
+    {
+      "english": "How much is this, please?",
+      "hungarian": "Mennyibe kerül ez, kérem?",
+      "transliteration": "Mennyibe kerül ez, kérem?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T05:29:22.655348"
+    },
+    {
+      "english": "I’m sorry, I lost my wallet.",
+      "hungarian": "Sajnálom, elveszett a pénztárcám.",
+      "transliteration": "Sajnálom, elveszett a pénztárcám.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-08T05:29:22.655350"
     }
   ],
-  "last_updated": "2026-12-07T22:11:29.808392"
+  "last_updated": "2026-12-08T05:29:22.655352"
 }
