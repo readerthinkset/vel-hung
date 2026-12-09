@@ -27201,7 +27201,28 @@
       "transliteration": "Most itt vagyok, és minden rendben.",
       "category": "Happiness",
       "generated_at": "2026-12-09T02:10:23.772610"
+    },
+    {
+      "english": "Hi, could we get a table?",
+      "hungarian": "Szia, tudnánk kérni egy asztalt?",
+      "transliteration": "Szia, tudnánk kérni egy asztalt?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T12:02:59.336729"
+    },
+    {
+      "english": "Is there a weekday lunch special?",
+      "hungarian": "Van valami ebédmenü hétköznap?",
+      "transliteration": "Van valami ebédmenü hétköznap?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T12:02:59.336742"
+    },
+    {
+      "english": "Do you have gluten-free options?",
+      "hungarian": "Van gluténmentes étel, esetleg?",
+      "transliteration": "Van gluténmentes étel, esetleg?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T12:02:59.336744"
     }
   ],
-  "last_updated": "2026-12-09T02:10:23.772612"
+  "last_updated": "2026-12-09T12:02:59.336746"
 }
