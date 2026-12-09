@@ -27222,7 +27222,28 @@
       "transliteration": "Van gluténmentes étel, esetleg?",
       "category": "Restaurant",
       "generated_at": "2026-12-09T12:02:59.336744"
+    },
+    {
+      "english": "A night owl hunts quietly in trees.",
+      "hungarian": "A kuvik halkan vadászik a fák közt.",
+      "transliteration": "A kuvik halkan vadászik a fák közt.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:46:00.766059"
+    },
+    {
+      "english": "A bold wild boar pushes through bushes.",
+      "hungarian": "A vaddisznó bátran túrja a bokrokat.",
+      "transliteration": "A vaddisznó bátran túrja a bokrokat.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:46:00.766076"
+    },
+    {
+      "english": "A diligent woodpecker taps the trunk.",
+      "hungarian": "A harkály kitartóan csapkodja a törzset.",
+      "transliteration": "A harkály kitartóan csapkodja a törzset.",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:46:00.766078"
     }
   ],
-  "last_updated": "2026-12-09T12:02:59.336746"
+  "last_updated": "2026-12-09T23:46:00.766079"
 }
