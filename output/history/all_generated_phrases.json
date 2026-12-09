@@ -27180,7 +27180,28 @@
       "transliteration": "Jól szórakozz, és pihenj sokat.",
       "category": "Holidays",
       "generated_at": "2026-12-08T20:57:25.363786"
+    },
+    {
+      "english": "Feel the joy, just for a moment.",
+      "hungarian": "Érezd a jót, csak egy pillanatra.",
+      "transliteration": "Érezd a jót, csak egy pillanatra.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T02:10:23.772595"
+    },
+    {
+      "english": "Take a breath, and let it go.",
+      "hungarian": "Vegyél egy levegőt, és engedd el.",
+      "transliteration": "Vegyél egy levegőt, és engedd el.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T02:10:23.772609"
+    },
+    {
+      "english": "I’m okay, right here and now.",
+      "hungarian": "Most itt vagyok, és minden rendben.",
+      "transliteration": "Most itt vagyok, és minden rendben.",
+      "category": "Happiness",
+      "generated_at": "2026-12-09T02:10:23.772610"
     }
   ],
-  "last_updated": "2026-12-08T20:57:25.363788"
+  "last_updated": "2026-12-09T02:10:23.772612"
 }
