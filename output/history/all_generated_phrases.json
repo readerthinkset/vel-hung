@@ -27264,7 +27264,28 @@
       "transliteration": "Ölelj meg szorosan, kérlek, csak most.",
       "category": "Love",
       "generated_at": "2026-12-10T06:29:29.623751"
+    },
+    {
+      "english": "Could you send me the latest draft?",
+      "hungarian": "Meg tudnád küldeni a legfrissebb vázlatot?",
+      "transliteration": "Meg tudnád küldeni a legfrissebb vázlatot?",
+      "category": "Work",
+      "generated_at": "2026-12-10T14:54:21.960721"
+    },
+    {
+      "english": "Can we sync up on this today?",
+      "hungarian": "Ma ráérünk erre, egyeztessünk?",
+      "transliteration": "Ma ráérünk erre, egyeztessünk?",
+      "category": "Work",
+      "generated_at": "2026-12-10T14:54:21.960738"
+    },
+    {
+      "english": "Who owns the next milestone?",
+      "hungarian": "Ki felel a következő mérföldkőért?",
+      "transliteration": "Ki felel a következő mérföldkőért?",
+      "category": "Work",
+      "generated_at": "2026-12-10T14:54:21.960740"
     }
   ],
-  "last_updated": "2026-12-10T06:29:29.623753"
+  "last_updated": "2026-12-10T14:54:21.960741"
 }
