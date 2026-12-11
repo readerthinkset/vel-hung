@@ -27306,7 +27306,28 @@
       "transliteration": "Kérek három csésze kávét.",
       "category": "Numbers",
       "generated_at": "2026-12-11T02:05:08.217363"
+    },
+    {
+      "english": "My dad, he’s my go-to for advice.",
+      "hungarian": "Az apám, tőle kérek tanácsot.",
+      "transliteration": "Az a'paam, tőle kérek tanaacsot.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T08:16:20.745071"
+    },
+    {
+      "english": "My mom, she packs snacks for trips.",
+      "hungarian": "A mamám csomagol uzsonnát kirándulásra.",
+      "transliteration": "A mamá' m csomagol uzsonná't kirándulásra.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T08:16:20.745083"
+    },
+    {
+      "english": "My brother, he always protects me.",
+      "hungarian": "A bátyám mindig megvéd engem.",
+      "transliteration": "A baatyám mindig megvéd engem.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-11T08:16:20.745087"
     }
   ],
-  "last_updated": "2026-12-11T02:05:08.217364"
+  "last_updated": "2026-12-11T08:16:20.745089"
 }
