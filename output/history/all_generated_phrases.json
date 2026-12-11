@@ -27285,7 +27285,28 @@
       "transliteration": "Ki felel a következő mérföldkőért?",
       "category": "Work",
       "generated_at": "2026-12-10T14:54:21.960740"
+    },
+    {
+      "english": "I have one cat at home.",
+      "hungarian": "Egy macskám van otthon.",
+      "transliteration": "Egy macskám van otthon.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T02:05:08.217342"
+    },
+    {
+      "english": "Two dogs are waiting outside.",
+      "hungarian": "Két kutya kint vár.",
+      "transliteration": "Két kutya kint vár.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T02:05:08.217359"
+    },
+    {
+      "english": "Three cups of coffee, please.",
+      "hungarian": "Kérek három csésze kávét.",
+      "transliteration": "Kérek három csésze kávét.",
+      "category": "Numbers",
+      "generated_at": "2026-12-11T02:05:08.217363"
     }
   ],
-  "last_updated": "2026-12-10T14:54:21.960741"
+  "last_updated": "2026-12-11T02:05:08.217364"
 }
