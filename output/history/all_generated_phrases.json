@@ -27369,7 +27369,28 @@
       "transliteration": "A buszmegállóban összenevetünk, beszélgetünk.",
       "category": "Culture",
       "generated_at": "2026-12-12T01:57:54.970307"
+    },
+    {
+      "english": "Where can I get coffee?",
+      "hungarian": "Hol kapok egy kávét?",
+      "transliteration": "Hol kapok egy kávét?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T08:29:22.371913"
+    },
+    {
+      "english": "How do I get there from here?",
+      "hungarian": "Hogy jutok el innen oda?",
+      "transliteration": "Hogy jutok el innen oda?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T08:29:22.371924"
+    },
+    {
+      "english": "Do you have a restroom here?",
+      "hungarian": "Van itt mosdó?",
+      "transliteration": "Van itt mosdó?",
+      "category": "Travel",
+      "generated_at": "2026-12-12T08:29:22.371926"
     }
   ],
-  "last_updated": "2026-12-12T01:57:54.970309"
+  "last_updated": "2026-12-12T08:29:22.371928"
 }
