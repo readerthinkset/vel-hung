@@ -27390,7 +27390,28 @@
       "transliteration": "Van itt mosdó?",
       "category": "Travel",
       "generated_at": "2026-12-12T08:29:22.371926"
+    },
+    {
+      "english": "I lift my chin, keep going.",
+      "hungarian": "Emelem az állam, megyek tovább.",
+      "transliteration": "Emelem az allam, megyek tovabb",
+      "category": "Strength",
+      "generated_at": "2026-12-12T15:08:00.906706"
+    },
+    {
+      "english": "Breathe, then stand your ground.",
+      "hungarian": "Lélegezz, aztán tartsd magad.",
+      "transliteration": "Lelegezz, aztan tartsd magad",
+      "category": "Strength",
+      "generated_at": "2026-12-12T15:08:00.906720"
+    },
+    {
+      "english": "Stay steady, even if you wobble.",
+      "hungarian": "Maradj stabil, ha kicsit remegsz.",
+      "transliteration": "Maradj stabil, ha kicsit remegsz",
+      "category": "Strength",
+      "generated_at": "2026-12-12T15:08:00.906721"
     }
   ],
-  "last_updated": "2026-12-12T08:29:22.371928"
+  "last_updated": "2026-12-12T15:08:00.906724"
 }
