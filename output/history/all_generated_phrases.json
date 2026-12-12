@@ -27348,7 +27348,28 @@
       "transliteration": "Vegyél egy nagy levegőt, aztán lazíts.",
       "category": "Health",
       "generated_at": "2026-12-11T15:51:52.599300"
+    },
+    {
+      "english": "In winter, we light the stove early.",
+      "hungarian": "Télen korán begyújtunk a kályhának.",
+      "transliteration": "Télen korán begyújtunk a kályhának.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T01:57:54.970292"
+    },
+    {
+      "english": "The bus is late, but we smile.",
+      "hungarian": "késik a busz, de mi csak mosolygunk.",
+      "transliteration": "Késik a busz, de mi csak mosolygunk.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T01:57:54.970305"
+    },
+    {
+      "english": "At the bus stop, you chat.",
+      "hungarian": "A buszmegállóban összenevetünk, beszélgetünk.",
+      "transliteration": "A buszmegállóban összenevetünk, beszélgetünk.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T01:57:54.970307"
     }
   ],
-  "last_updated": "2026-12-11T15:51:52.599302"
+  "last_updated": "2026-12-12T01:57:54.970309"
 }
