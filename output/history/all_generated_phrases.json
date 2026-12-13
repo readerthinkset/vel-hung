@@ -27453,7 +27453,28 @@
       "transliteration": "Mit jelent ez pontosan?",
       "category": "Education",
       "generated_at": "2026-12-13T06:40:20.746973"
+    },
+    {
+      "english": "I forgive you, and I mean it.",
+      "hungarian": "Megbocsátok neked, és komolyan gondolom.",
+      "transliteration": "Megboecsátok neked, és komolyan gondolom",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T13:56:26.869755"
+    },
+    {
+      "english": "I won't hold this against you.",
+      "hungarian": "Nem tartom ellened ezt.",
+      "transliteration": "Nem tartom ellened ezt",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T13:56:26.869770"
+    },
+    {
+      "english": "We can talk it through, together.",
+      "hungarian": "Beszéljük át, együtt.",
+      "transliteration": "Beszéljük át, együtt",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T13:56:26.869772"
     }
   ],
-  "last_updated": "2026-12-13T06:40:20.746974"
+  "last_updated": "2026-12-13T13:56:26.869773"
 }
