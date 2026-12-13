@@ -27432,7 +27432,28 @@
       "transliteration": "Fáj a szeme m.",
       "category": "Body Parts",
       "generated_at": "2026-12-13T00:38:51.432383"
+    },
+    {
+      "english": "Can you repeat that, please?",
+      "hungarian": "Meg tudod ismételni, kérlek?",
+      "transliteration": "Meg tudod ismételni, kérlek?",
+      "category": "Education",
+      "generated_at": "2026-12-13T06:40:20.746957"
+    },
+    {
+      "english": "Could you speak a bit slower?",
+      "hungarian": "Tudnál egy kicsit lassabban?",
+      "transliteration": "Tudnál egy kicsit lassabban?",
+      "category": "Education",
+      "generated_at": "2026-12-13T06:40:20.746971"
+    },
+    {
+      "english": "What does this mean exactly?",
+      "hungarian": "Mit jelent ez pontosan?",
+      "transliteration": "Mit jelent ez pontosan?",
+      "category": "Education",
+      "generated_at": "2026-12-13T06:40:20.746973"
     }
   ],
-  "last_updated": "2026-12-13T00:38:51.432384"
+  "last_updated": "2026-12-13T06:40:20.746974"
 }
