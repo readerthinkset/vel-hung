@@ -27516,7 +27516,28 @@
       "transliteration": "Jól értem, mit jelent ez",
       "category": "Confidence",
       "generated_at": "2026-12-14T06:48:37.732658"
+    },
+    {
+      "english": "Right now, it’s time to go.",
+      "hungarian": "Most indulni kell.",
+      "transliteration": "Moszt indulni kell.",
+      "category": "Time",
+      "generated_at": "2026-12-14T14:59:08.451934"
+    },
+    {
+      "english": "Wait here, just for a minute.",
+      "hungarian": "Várj itt, csak egy percre.",
+      "transliteration": "Várj itt, csupán egy percre.",
+      "category": "Time",
+      "generated_at": "2026-12-14T14:59:08.451948"
+    },
+    {
+      "english": "We’re early, so we can relax.",
+      "hungarian": "Korán jöttünk, nyugodtan várhatunk.",
+      "transliteration": "Koran jöttünk, nyugodtan várhatunk.",
+      "category": "Time",
+      "generated_at": "2026-12-14T14:59:08.451950"
     }
   ],
-  "last_updated": "2026-12-14T06:48:37.732663"
+  "last_updated": "2026-12-14T14:59:08.451952"
 }
