@@ -27495,7 +27495,28 @@
       "transliteration": "Hibazni szabad, csak ne allj le",
       "category": "Perseverance",
       "generated_at": "2026-12-14T00:13:32.844593"
+    },
+    {
+      "english": "I’m confident I can manage this.",
+      "hungarian": "Biztos vagyok benne, hogy ezt megoldom.",
+      "transliteration": "Biszo vagyok benne, hogy ezt megoldom",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:48:37.732644"
+    },
+    {
+      "english": "This sentence feels natural now.",
+      "hungarian": "Most már természetes ez a mondat.",
+      "transliteration": "Mos már természetes ez a mondat",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:48:37.732656"
+    },
+    {
+      "english": "I understand the meaning well.",
+      "hungarian": "Jól értem, mit jelent ez.",
+      "transliteration": "Jól értem, mit jelent ez",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T06:48:37.732658"
     }
   ],
-  "last_updated": "2026-12-14T00:13:32.844595"
+  "last_updated": "2026-12-14T06:48:37.732663"
 }
