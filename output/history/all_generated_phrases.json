@@ -27474,7 +27474,28 @@
       "transliteration": "Beszéljük át, együtt",
       "category": "Forgiveness",
       "generated_at": "2026-12-13T13:56:26.869772"
+    },
+    {
+      "english": "Keep going, even if it’s ugly.",
+      "hungarian": "Menj tovább, ha kicsit rondán is megy.",
+      "transliteration": "Menj tovabb, ha kicsit rondan is megy",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T00:13:32.844576"
+    },
+    {
+      "english": "Don’t quit after the first try.",
+      "hungarian": "Ne add fel az első próbánál.",
+      "transliteration": "Ne add fel az elso probanal",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T00:13:32.844592"
+    },
+    {
+      "english": "Stumbles happen, just carry on.",
+      "hungarian": "Hibázni szabad, csak ne állj le.",
+      "transliteration": "Hibazni szabad, csak ne allj le",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T00:13:32.844593"
     }
   ],
-  "last_updated": "2026-12-13T13:56:26.869773"
+  "last_updated": "2026-12-14T00:13:32.844595"
 }
