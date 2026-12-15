@@ -27579,7 +27579,28 @@
       "transliteration": "Vegyél egy nyugodt levegőt, mosolyogj.",
       "category": "Mindfulness",
       "generated_at": "2026-12-15T13:03:53.188267"
+    },
+    {
+      "english": "The morning is surprisingly warm.",
+      "hungarian": "Reggel meglepően meleg van.",
+      "transliteration": "Reggel meglepoen meleg van",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:53:34.667488"
+    },
+    {
+      "english": "It gets colder by late afternoon.",
+      "hungarian": "Késő délutánra hűvösebb lesz.",
+      "transliteration": "Keső delutanra huvesebb lesz",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:53:34.667502"
+    },
+    {
+      "english": "The sun is out for a bit.",
+      "hungarian": "A nap egy kicsit kisüt.",
+      "transliteration": "A nap egy kicsit kisüt",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:53:34.667504"
     }
   ],
-  "last_updated": "2026-12-15T13:03:53.188268"
+  "last_updated": "2026-12-15T19:53:34.667506"
 }
