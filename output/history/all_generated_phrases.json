@@ -27537,7 +27537,28 @@
       "transliteration": "Koran jöttünk, nyugodtan várhatunk.",
       "category": "Time",
       "generated_at": "2026-12-14T14:59:08.451950"
+    },
+    {
+      "english": "Morning light warms everything, bit by bit.",
+      "hungarian": "Reggeli fény lassan mindent felmelegít.",
+      "transliteration": "Reggeli feny lassan mindent felmelegit",
+      "category": "Nature",
+      "generated_at": "2026-12-15T05:45:20.027972"
+    },
+    {
+      "english": "The river keeps flowing, no hurry.",
+      "hungarian": "A folyó csak megy tovább, sietés nélkül.",
+      "transliteration": "A folyo csak megy tovabb, sietes nelkul",
+      "category": "Nature",
+      "generated_at": "2026-12-15T05:45:20.027985"
+    },
+    {
+      "english": "A gentle rain falls, softly and steady.",
+      "hungarian": "Finom eső esik, csendesen és kitartóan.",
+      "transliteration": "Finom eso esik, csendesen es kitartoan",
+      "category": "Nature",
+      "generated_at": "2026-12-15T05:45:20.027987"
     }
   ],
-  "last_updated": "2026-12-14T14:59:08.451952"
+  "last_updated": "2026-12-15T05:45:20.027989"
 }
