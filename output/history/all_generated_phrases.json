@@ -27663,7 +27663,28 @@
       "transliteration": "Középre tedd a súlyod, ne feszíts.",
       "category": "Balance",
       "generated_at": "2026-12-16T11:58:03.473390"
+    },
+    {
+      "english": "Great job, you got the word right.",
+      "hungarian": "Szuper, eltaláltad a szót.",
+      "transliteration": "Szuper, eltaláltad a szót",
+      "category": "Success",
+      "generated_at": "2026-12-16T19:11:33.862305"
+    },
+    {
+      "english": "Nice, that grammar works here.",
+      "hungarian": "Szuper, itt ez a nyelvtan működik.",
+      "transliteration": "Szüper, itt ez a nyelvtan működik",
+      "category": "Success",
+      "generated_at": "2026-12-16T19:11:33.862321"
+    },
+    {
+      "english": "Good timing, you said it smoothly.",
+      "hungarian": "Jókor mondtad, szépen ment.",
+      "transliteration": "Jokor mondtad, szípen ment",
+      "category": "Success",
+      "generated_at": "2026-12-16T19:11:33.862323"
     }
   ],
-  "last_updated": "2026-12-16T11:58:03.473392"
+  "last_updated": "2026-12-16T19:11:33.862325"
 }
