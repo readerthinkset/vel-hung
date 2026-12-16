@@ -27684,7 +27684,28 @@
       "transliteration": "Jokor mondtad, szípen ment",
       "category": "Success",
       "generated_at": "2026-12-16T19:11:33.862323"
+    },
+    {
+      "english": "I roll out of bed, slowly.",
+      "hungarian": "Fölgurulok az ágyból, lassan.",
+      "transliteration": "Fölg urolok az ágyból, lassan",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T23:17:17.058535"
+    },
+    {
+      "english": "I head to the bathroom right away.",
+      "hungarian": "Rögtön a fürdőbe megyek.",
+      "transliteration": "Rögtön a fürdőbe megyek",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T23:17:17.058552"
+    },
+    {
+      "english": "I wash up, then take a breath.",
+      "hungarian": "Megdörzsölöm magam, aztán egyet lélegzek.",
+      "transliteration": "Megdörzsölöm magam, asztán egyet lélegzek",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T23:17:17.058554"
     }
   ],
-  "last_updated": "2026-12-16T19:11:33.862325"
+  "last_updated": "2026-12-16T23:17:17.058555"
 }
