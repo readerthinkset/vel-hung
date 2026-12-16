@@ -27621,7 +27621,28 @@
       "transliteration": "Mondj igent a következő furcsa ötleten.",
       "category": "Creativity",
       "generated_at": "2026-12-16T03:59:29.505680"
+    },
+    {
+      "english": "Set aside money before spending anything.",
+      "hungarian": "Tegyél félre pénzt, mielőtt bármit költenél.",
+      "transliteration": "Te-gyél fe-lre pénzt, mi-e-lőtt bár-mit köl-te-nél.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T07:48:35.627018"
+    },
+    {
+      "english": "Make your money work, not sit.",
+      "hungarian": "Dolgoztasd a pénzt, ne csak álljon.",
+      "transliteration": "Dol-goz-tasd a pénzt, ne csak ál-ljon.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T07:48:35.627033"
+    },
+    {
+      "english": "Aim for steady growth, not hype.",
+      "hungarian": "Inkább lassú, de biztos növekedésre törekedj.",
+      "transliteration": "In-kább las-sú, de biz-tos nö-ve ke-dés-re tö-re-kedj.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T07:48:35.627034"
     }
   ],
-  "last_updated": "2026-12-16T03:59:29.505681"
+  "last_updated": "2026-12-16T07:48:35.627036"
 }
