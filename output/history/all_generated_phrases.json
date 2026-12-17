@@ -27747,7 +27747,28 @@
       "transliteration": "Törtenik va-lami jo, es eszreveszem",
       "category": "Joy",
       "generated_at": "2026-12-17T15:26:39.396752"
+    },
+    {
+      "english": "Hi there, good to see you.",
+      "hungarian": "Szia, jó, hogy itt vagy!",
+      "transliteration": "Szia, jó, hogy itt vagy!",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T20:50:39.872734"
+    },
+    {
+      "english": "Hello! Come in, it’s nice here.",
+      "hungarian": "Jó napot! Gyere be, itt jó.",
+      "transliteration": "Jó napot! Gyere be, itt jó.",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T20:50:39.872747"
+    },
+    {
+      "english": "Hi, hope you’re doing well.",
+      "hungarian": "Szia, remélem, minden rendben.",
+      "transliteration": "Szia, remélem, minden rendben.",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T20:50:39.872748"
     }
   ],
-  "last_updated": "2026-12-17T15:26:39.396753"
+  "last_updated": "2026-12-17T20:50:39.872749"
 }
