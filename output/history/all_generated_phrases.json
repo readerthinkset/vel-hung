@@ -27726,7 +27726,28 @@
       "transliteration": "Most csak mosolygok, megállás nélkül.",
       "category": "Feelings",
       "generated_at": "2026-12-17T06:41:56.251970"
+    },
+    {
+      "english": "Joy fills my chest, just like that.",
+      "hungarian": "Az öröm betölt, csak úgy.",
+      "transliteration": "Az oerröm betölt, csu-k úgy",
+      "category": "Joy",
+      "generated_at": "2026-12-17T15:26:39.396732"
+    },
+    {
+      "english": "A smile comes, and I feel it.",
+      "hungarian": "Jön a mosoly, és érzem.",
+      "transliteration": "Jon a mosoly, es erzem",
+      "category": "Joy",
+      "generated_at": "2026-12-17T15:26:39.396750"
+    },
+    {
+      "english": "Something good happens, and I notice.",
+      "hungarian": "Történik valami jó, és észreveszem.",
+      "transliteration": "Törtenik va-lami jo, es eszreveszem",
+      "category": "Joy",
+      "generated_at": "2026-12-17T15:26:39.396752"
     }
   ],
-  "last_updated": "2026-12-17T06:41:56.251971"
+  "last_updated": "2026-12-17T15:26:39.396753"
 }
