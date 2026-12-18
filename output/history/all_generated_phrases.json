@@ -27768,7 +27768,28 @@
       "transliteration": "Szia, remélem, minden rendben.",
       "category": "Greetings",
       "generated_at": "2026-12-17T20:50:39.872748"
+    },
+    {
+      "english": "I need to reboot the computer, please.",
+      "hungarian": "Kérem, újra kell indítanom a gépet.",
+      "transliteration": "Kérem, újra kell indítanom a gépet.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T05:58:04.670761"
+    },
+    {
+      "english": "The phone is updating, don’t touch it.",
+      "hungarian": "A telefonom frissül, ne nyúlj hozzá.",
+      "transliteration": "A telefonom frissül, ne nyúlj hozzá.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T05:58:04.670778"
+    },
+    {
+      "english": "Try restarting the app, it hangs.",
+      "hungarian": "Indítsd újra az appot, lefagyott.",
+      "transliteration": "Indítsd újra az appot, lefagyott.",
+      "category": "Technology",
+      "generated_at": "2026-12-18T05:58:04.670779"
     }
   ],
-  "last_updated": "2026-12-17T20:50:39.872749"
+  "last_updated": "2026-12-18T05:58:04.670781"
 }
