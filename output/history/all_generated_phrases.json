@@ -27873,7 +27873,28 @@
       "transliteration": "Jobbá teszed a reggeleimet.",
       "category": "Love",
       "generated_at": "2026-12-19T14:44:37.653729"
+    },
+    {
+      "english": "Say it naturally, then repeat.",
+      "hungarian": "Mondd természetesen, aztán ismételd.",
+      "transliteration": "Mondj természetesen, aztán ismételd.",
+      "category": "Directions",
+      "generated_at": "2026-12-19T19:59:02.912520"
+    },
+    {
+      "english": "Slow down a bit, stay smooth.",
+      "hungarian": "Lassíts kicsit, de maradj folyamatos.",
+      "transliteration": "Lassíts kicsit, de maradj folyamatos.",
+      "category": "Directions",
+      "generated_at": "2026-12-19T19:59:02.912531"
+    },
+    {
+      "english": "Make the vowel short and clear.",
+      "hungarian": "Legyen a magánhangzó rövid és tiszta.",
+      "transliteration": "Legyen a magánhangzó rövid és tiszta.",
+      "category": "Directions",
+      "generated_at": "2026-12-19T19:59:02.912533"
     }
   ],
-  "last_updated": "2026-12-19T14:44:37.653731"
+  "last_updated": "2026-12-19T19:59:02.912555"
 }
