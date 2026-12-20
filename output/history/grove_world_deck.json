@@ -1,6 +1,5 @@
 {
   "deck": [
-    "jungle",
     "sunflower",
     "tulips",
     "snow",
@@ -21,7 +20,8 @@
     "nightglow",
     "rainbow",
     "mushroom",
-    "beach"
+    "beach",
+    "jungle"
   ],
-  "updated": "2026-12-20T14:54:30.599904"
+  "updated": "2026-12-20T20:20:08.422512"
 }

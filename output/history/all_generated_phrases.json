@@ -27936,7 +27936,28 @@
       "transliteration": "Nagyón jól csinálod, tenyleg",
       "category": "Happiness",
       "generated_at": "2026-12-20T14:54:37.823439"
+    },
+    {
+      "english": "Hang in there, it gets better.",
+      "hungarian": "Tarts ki, jobb lesz.",
+      "transliteration": "Tarts ki, jobb lesz.",
+      "category": "Patience",
+      "generated_at": "2026-12-20T20:20:19.376098"
+    },
+    {
+      "english": "Give it time, don’t panic.",
+      "hungarian": "Adj neki időt, ne pánikolj.",
+      "transliteration": "Adj neki időt, ne pánikolj.",
+      "category": "Patience",
+      "generated_at": "2026-12-20T20:20:19.376116"
+    },
+    {
+      "english": "Take it slow, you’re not late.",
+      "hungarian": "Lassan, nem maradsz le.",
+      "transliteration": "Lassan, nem maradsz le.",
+      "category": "Patience",
+      "generated_at": "2026-12-20T20:20:19.376118"
     }
   ],
-  "last_updated": "2026-12-20T14:54:37.823441"
+  "last_updated": "2026-12-20T20:20:19.376120"
 }
