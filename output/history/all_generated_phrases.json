@@ -27894,7 +27894,28 @@
       "transliteration": "Legyen a magánhangzó rövid és tiszta.",
       "category": "Directions",
       "generated_at": "2026-12-19T19:59:02.912533"
+    },
+    {
+      "english": "Thanks, I got it.",
+      "hungarian": "Köszi, megvan.",
+      "transliteration": "Köcsi, megvan.",
+      "category": "Work",
+      "generated_at": "2026-12-20T05:43:43.202988"
+    },
+    {
+      "english": "Could you send the files, please?",
+      "hungarian": "Elküldenéd a fájlokat, kérlek?",
+      "transliteration": "Elküldenéd a fájlokat, kérlek?",
+      "category": "Work",
+      "generated_at": "2026-12-20T05:43:43.203005"
+    },
+    {
+      "english": "I’ll follow up with you today.",
+      "hungarian": "Ma visszajövök rád a témában.",
+      "transliteration": "Ma visszajövök rád a témában.",
+      "category": "Work",
+      "generated_at": "2026-12-20T05:43:43.203006"
     }
   ],
-  "last_updated": "2026-12-19T19:59:02.912555"
+  "last_updated": "2026-12-20T05:43:43.203008"
 }
