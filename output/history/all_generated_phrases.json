@@ -27999,7 +27999,28 @@
       "transliteration": "A kis szokások idővel mindent megváltoztatnak.",
       "category": "Self Improvement",
       "generated_at": "2026-12-21T18:17:18.688626"
+    },
+    {
+      "english": "Call 112, there’s been an accident.",
+      "hungarian": "Hívja a 112-t, baleset történt.",
+      "transliteration": "Hívja a 112-t, baleset történt.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T23:17:27.350664"
+    },
+    {
+      "english": "Someone is unconscious, please help.",
+      "hungarian": "Valaki eszméletlen, segítsenek kérlek.",
+      "transliteration": "Valaki eszméletlen, segítsenek kérlek.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T23:17:27.350682"
+    },
+    {
+      "english": "I can’t hear, help me right now.",
+      "hungarian": "Nem hallok rendesen, segítsenek most.",
+      "transliteration": "Nem hallok rendesen, segítsenek most.",
+      "category": "Emergency",
+      "generated_at": "2026-12-21T23:17:27.350683"
     }
   ],
-  "last_updated": "2026-12-21T18:17:18.688627"
+  "last_updated": "2026-12-21T23:17:27.350684"
 }
