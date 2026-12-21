@@ -27957,7 +27957,28 @@
       "transliteration": "Lassan, nem maradsz le.",
       "category": "Patience",
       "generated_at": "2026-12-20T20:20:19.376118"
+    },
+    {
+      "english": "Listen, it starts very quietly.",
+      "hungarian": "Figyelj, nagyon halkan indul.",
+      "transliteration": "Figyelj, nagyón halkan indul.",
+      "category": "Music",
+      "generated_at": "2026-12-21T06:25:06.745036"
+    },
+    {
+      "english": "Now it gets a bit brighter.",
+      "hungarian": "Most kicsit fényesebb lesz.",
+      "transliteration": "Most kicsit fenyesebb lesz.",
+      "category": "Music",
+      "generated_at": "2026-12-21T06:25:06.745051"
+    },
+    {
+      "english": "Keep your ears open, please.",
+      "hungarian": "Tartsd nyitva a füled, kérlek.",
+      "transliteration": "Tartsd nyitva a füloed, kérlek.",
+      "category": "Music",
+      "generated_at": "2026-12-21T06:25:06.745052"
     }
   ],
-  "last_updated": "2026-12-20T20:20:19.376120"
+  "last_updated": "2026-12-21T06:25:06.745053"
 }
