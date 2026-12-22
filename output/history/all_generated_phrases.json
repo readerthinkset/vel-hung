@@ -28020,7 +28020,28 @@
       "transliteration": "Nem hallok rendesen, segítsenek most.",
       "category": "Emergency",
       "generated_at": "2026-12-21T23:17:27.350683"
+    },
+    {
+      "english": "Hi, where can I get tickets?",
+      "hungarian": "Szia, hol tudok jegyet venni?",
+      "transliteration": "Szia, hol tudok jegyet venni?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T07:05:49.094855"
+    },
+    {
+      "english": "How do I buy a day pass?",
+      "hungarian": "Hogyan lehet venni egy napi bérletet?",
+      "transliteration": "Hogyan lehet venni egy napi bérletet?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T07:05:49.094867"
+    },
+    {
+      "english": "Is there a cheaper option?",
+      "hungarian": "Van olcsóbb megoldás?",
+      "transliteration": "Van olcsóbb megoldás?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T07:05:49.094869"
     }
   ],
-  "last_updated": "2026-12-21T23:17:27.350684"
+  "last_updated": "2026-12-22T07:05:49.094871"
 }
