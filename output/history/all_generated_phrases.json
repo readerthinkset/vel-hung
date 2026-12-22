@@ -28041,7 +28041,28 @@
       "transliteration": "Van olcsóbb megoldás?",
       "category": "Travel",
       "generated_at": "2026-12-22T07:05:49.094869"
+    },
+    {
+      "english": "A cheerful dog wags its tail.",
+      "hungarian": "Egy vidám kutya csóválja a farkát.",
+      "transliteration": "Egy vidám kutya csóválja a farkát",
+      "category": "Animals",
+      "generated_at": "2026-12-22T16:15:35.275096"
+    },
+    {
+      "english": "The cat stretches, then curls up.",
+      "hungarian": "A cica kinyújtózik, aztán összegömbölyödik.",
+      "transliteration": "A cica kinyújtózik, aztán összegömbölyödik",
+      "category": "Animals",
+      "generated_at": "2026-12-22T16:15:35.275110"
+    },
+    {
+      "english": "A bold rooster crows at dawn.",
+      "hungarian": "Egy bátor kakas kukorékol hajnalban.",
+      "transliteration": "Egy bátor kakas kukorékol hajnalban",
+      "category": "Animals",
+      "generated_at": "2026-12-22T16:15:35.275111"
     }
   ],
-  "last_updated": "2026-12-22T07:05:49.094871"
+  "last_updated": "2026-12-22T16:15:35.275112"
 }
