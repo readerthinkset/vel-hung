@@ -28062,7 +28062,28 @@
       "transliteration": "Egy bátor kakas kukorékol hajnalban",
       "category": "Animals",
       "generated_at": "2026-12-22T16:15:35.275111"
+    },
+    {
+      "english": "Let’s take a walk by the river.",
+      "hungarian": "Sétáljunk egyet a folyóparton.",
+      "transliteration": "Sétáljunk egyet a folyóparton",
+      "category": "Culture",
+      "generated_at": "2026-12-22T21:42:45.197269"
+    },
+    {
+      "english": "The tram rattles, and locals chat.",
+      "hungarian": "Zörög a villamos, beszélgetnek az emberek.",
+      "transliteration": "Zörög a villamos, beszélgetnek az emberek",
+      "category": "Culture",
+      "generated_at": "2026-12-22T21:42:45.197280"
+    },
+    {
+      "english": "You should try langos when it’s hot.",
+      "hungarian": "Próbáld ki a lángost, amíg forró.",
+      "transliteration": "Próbáld ki a lángost, amíg forró",
+      "category": "Culture",
+      "generated_at": "2026-12-22T21:42:45.197282"
     }
   ],
-  "last_updated": "2026-12-22T16:15:35.275112"
+  "last_updated": "2026-12-22T21:42:45.197284"
 }
