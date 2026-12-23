@@ -28125,7 +28125,28 @@
       "transliteration": "Diófélékre allergiás vagyok",
       "category": "Restaurant",
       "generated_at": "2026-12-23T16:13:59.190613"
+    },
+    {
+      "english": "My arm feels heavy today.",
+      "hungarian": "Ma nehéznek érzem a karom.",
+      "transliteration": "Maa nehéznek érzem a karom.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T21:38:43.888031"
+    },
+    {
+      "english": "My elbow is sore from work.",
+      "hungarian": "Fáj a könyököm, a munkától.",
+      "transliteration": "Fáy a könyököm, a munkától.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T21:38:43.888047"
+    },
+    {
+      "english": "My shoulder hurts when I lift.",
+      "hungarian": "Fáj a vállam, ha emelek.",
+      "transliteration": "Fáy a vállam, ha emelek.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T21:38:43.888050"
     }
   ],
-  "last_updated": "2026-12-23T16:13:59.190614"
+  "last_updated": "2026-12-23T21:38:43.888051"
 }
