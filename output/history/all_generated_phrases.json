@@ -28104,7 +28104,28 @@
       "transliteration": "Semmi sieztég, csak folytasd",
       "category": "Perseverance",
       "generated_at": "2026-12-23T06:36:52.349278"
+    },
+    {
+      "english": "We need a quiet corner, please.",
+      "hungarian": "Kérünk egy csendesebb sarkot, ha lehet.",
+      "transliteration": "Kerünk egy csendesebbb sarkot, ha lehet",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T16:13:59.190599"
+    },
+    {
+      "english": "Do you have any good local dishes?",
+      "hungarian": "Van valami jó helyi étel?",
+      "transliteration": "Van valami jó helyi étel",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T16:13:59.190611"
+    },
+    {
+      "english": "I’m allergic to peanuts.",
+      "hungarian": "Diófélékre allergiás vagyok.",
+      "transliteration": "Diófélékre allergiás vagyok",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T16:13:59.190613"
     }
   ],
-  "last_updated": "2026-12-23T06:36:52.349279"
+  "last_updated": "2026-12-23T16:13:59.190614"
 }
