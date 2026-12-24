@@ -28167,7 +28167,28 @@
       "transliteration": "Adj öt per-cet, kér-lek.",
       "category": "Time",
       "generated_at": "2026-12-24T06:48:02.156109"
+    },
+    {
+      "english": "Thank you, you really helped me.",
+      "hungarian": "Köszönöm, tényleg sokat segítettél.",
+      "transliteration": "Koszonoom, tenyleg sokat segitettel",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:58:45.696254"
+    },
+    {
+      "english": "Thanks for being so kind to me.",
+      "hungarian": "Köszi, hogy velem mindig ilyen kedves vagy.",
+      "transliteration": "Koszi, hogy velem mindíg ilyen kedves vagy",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:58:45.696272"
+    },
+    {
+      "english": "Thank you, I feel much better now.",
+      "hungarian": "Köszi, most már sokkal jobban vagyok.",
+      "transliteration": "Koszi, most mar sokkal jobban vagyok",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:58:45.696274"
     }
   ],
-  "last_updated": "2026-12-24T06:48:02.156111"
+  "last_updated": "2026-12-24T15:58:45.696276"
 }
