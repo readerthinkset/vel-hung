@@ -28146,7 +28146,28 @@
       "transliteration": "Fáy a vállam, ha emelek.",
       "category": "Body Parts",
       "generated_at": "2026-12-23T21:38:43.888050"
+    },
+    {
+      "english": "Time to head out, let's go.",
+      "hungarian": "Ideje indulni, menjünk.",
+      "transliteration": "I-je in-dul-ni, men-jünk.",
+      "category": "Time",
+      "generated_at": "2026-12-24T06:48:02.156094"
+    },
+    {
+      "english": "Wait a bit, I’m almost ready.",
+      "hungarian": "Várj egy kicsit, szinte kész vagyok.",
+      "transliteration": "Várj egy ki-csit, szin-te kész va-gyok.",
+      "category": "Time",
+      "generated_at": "2026-12-24T06:48:02.156107"
+    },
+    {
+      "english": "Give me five minutes, please.",
+      "hungarian": "Adj öt percet, kérlek.",
+      "transliteration": "Adj öt per-cet, kér-lek.",
+      "category": "Time",
+      "generated_at": "2026-12-24T06:48:02.156109"
     }
   ],
-  "last_updated": "2026-12-23T21:38:43.888051"
+  "last_updated": "2026-12-24T06:48:02.156111"
 }
