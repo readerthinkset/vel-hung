@@ -28188,7 +28188,28 @@
       "transliteration": "Koszi, most mar sokkal jobban vagyok",
       "category": "Gratitude",
       "generated_at": "2026-12-24T15:58:45.696274"
+    },
+    {
+      "english": "Where can I try it on?",
+      "hungarian": "Hol tudom felpróbálni?",
+      "transliteration": "Hol tudom felprobalni?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:37:33.416907"
+    },
+    {
+      "english": "Do you have it in my size?",
+      "hungarian": "Megvan a saját méretemben?",
+      "transliteration": "Megvan a sajat meretemben?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:37:33.416922"
+    },
+    {
+      "english": "Is there any offer on this?",
+      "hungarian": "Van valami kedvezmény erre?",
+      "transliteration": "Van valami kedvezmeny erre?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:37:33.416924"
     }
   ],
-  "last_updated": "2026-12-24T15:58:45.696276"
+  "last_updated": "2026-12-24T21:37:33.416926"
 }
