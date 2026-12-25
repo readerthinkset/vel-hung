@@ -28251,7 +28251,28 @@
       "transliteration": "Bátran hibázz, nem baj.",
       "category": "Purpose",
       "generated_at": "2026-12-25T16:39:15.062168"
+    },
+    {
+      "english": "My mom always gives great advice.",
+      "hungarian": "Anyukám mindig jó tanácsokat ad.",
+      "transliteration": "Anyukám min‌den jó tanácsokat ad.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T21:40:06.530327"
+    },
+    {
+      "english": "My dad fixes things without complaining.",
+      "hungarian": "Apukám panaszkodás nélkül mindent megjavít.",
+      "transliteration": "Apukám panaszko dás nél kül mindent megjavít.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T21:40:06.530342"
+    },
+    {
+      "english": "My brother always pulls his weight.",
+      "hungarian": "A bátyám mindig kiveszi a részét.",
+      "transliteration": "A bátyám min‌dig kivészi a részét.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T21:40:06.530343"
     }
   ],
-  "last_updated": "2026-12-25T16:39:15.062170"
+  "last_updated": "2026-12-25T21:40:06.530345"
 }
