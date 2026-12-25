@@ -1,9 +1,6 @@
 {
-  "deck": [
-    "aurora"
-  ],
+  "deck": [],
   "recent": [
-    "desert",
     "lavender",
     "meadow",
     "sunset",
@@ -12,7 +9,8 @@
     "savanna",
     "lake",
     "autumn",
-    "bamboo"
+    "bamboo",
+    "aurora"
   ],
-  "updated": "2026-12-25T07:03:10.073017"
+  "updated": "2026-12-25T16:39:06.487622"
 }

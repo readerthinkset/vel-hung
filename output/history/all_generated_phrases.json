@@ -28230,7 +28230,28 @@
       "transliteration": "Kirakkék kék, mély és magabiztos.",
       "category": "Colors",
       "generated_at": "2026-12-25T07:03:17.723945"
+    },
+    {
+      "english": "Say it your way, Hungarian included.",
+      "hungarian": "Mondd a magad módján, magyarul is.",
+      "transliteration": "Mondjad a magad modján, magyarul is.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T16:39:15.062153"
+    },
+    {
+      "english": "Keep talking, even when it’s hard.",
+      "hungarian": "Beszélj tovább, ha nehéz is.",
+      "transliteration": "Beszélj tovább, ha nehéz is.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T16:39:15.062166"
+    },
+    {
+      "english": "Make small mistakes, it’s okay.",
+      "hungarian": "Bátran hibázz, nem baj.",
+      "transliteration": "Bátran hibázz, nem baj.",
+      "category": "Purpose",
+      "generated_at": "2026-12-25T16:39:15.062168"
     }
   ],
-  "last_updated": "2026-12-25T07:03:17.723947"
+  "last_updated": "2026-12-25T16:39:15.062170"
 }
