@@ -28314,7 +28314,28 @@
       "transliteration": "Ha nehéz is, ne add fel",
       "category": "Strength",
       "generated_at": "2026-12-26T15:21:30.643462"
+    },
+    {
+      "english": "Write it down, and keep going.",
+      "hungarian": "Írd le, és menj tovább.",
+      "transliteration": "Ird le, és menj tovább.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T20:30:39.838659"
+    },
+    {
+      "english": "Say it out loud, it clicks.",
+      "hungarian": "Mondd ki hangosan, és beakad.",
+      "transliteration": "Mondd ki hangosan, és beakad.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T20:30:39.838674"
+    },
+    {
+      "english": "Pause, then start the next word.",
+      "hungarian": "Állj meg egy pillanatra, aztán folytasd.",
+      "transliteration": "Állj meg egy pillanatra, aztán folytasd.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T20:30:39.838676"
     }
   ],
-  "last_updated": "2026-12-26T15:21:30.643463"
+  "last_updated": "2026-12-26T20:30:39.838678"
 }
