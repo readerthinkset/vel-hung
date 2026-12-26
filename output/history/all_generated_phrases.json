@@ -28293,7 +28293,28 @@
       "transliteration": "Ezt a mondatot végig tudom mondani.",
       "category": "Confidence",
       "generated_at": "2026-12-26T06:45:38.994533"
+    },
+    {
+      "english": "Stay patient, learn step by step.",
+      "hungarian": "Légy türelmes, tanulj lépésről lépésre.",
+      "transliteration": "Légy türelmes, tanulj lépésről lépésre",
+      "category": "Strength",
+      "generated_at": "2026-12-26T15:21:30.643449"
+    },
+    {
+      "english": "Keep your focus, and breathe.",
+      "hungarian": "Tartsd a fókuszt, és vegyél levegőt.",
+      "transliteration": "Tartsd a fókuszt, és vegyél levegőt",
+      "category": "Strength",
+      "generated_at": "2026-12-26T15:21:30.643460"
+    },
+    {
+      "english": "Even if it’s hard, don’t stop.",
+      "hungarian": "Ha nehéz is, ne add fel.",
+      "transliteration": "Ha nehéz is, ne add fel",
+      "category": "Strength",
+      "generated_at": "2026-12-26T15:21:30.643462"
     }
   ],
-  "last_updated": "2026-12-26T06:45:38.994536"
+  "last_updated": "2026-12-26T15:21:30.643463"
 }
