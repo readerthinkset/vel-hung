@@ -28272,7 +28272,28 @@
       "transliteration": "A bátyám min‌dig kivészi a részét.",
       "category": "Family Terms",
       "generated_at": "2026-12-25T21:40:06.530343"
+    },
+    {
+      "english": "I’ve got the right word now.",
+      "hungarian": "Megvan a jó szó most.",
+      "transliteration": "Megvan a jó szó most.",
+      "category": "Confidence",
+      "generated_at": "2026-12-26T06:45:38.994513"
+    },
+    {
+      "english": "I’m saying it, and it sounds right.",
+      "hungarian": "Mondom, és jól is hangzik.",
+      "transliteration": "Mondom, és jól is hangzik.",
+      "category": "Confidence",
+      "generated_at": "2026-12-26T06:45:38.994532"
+    },
+    {
+      "english": "I can finish this sentence confidently.",
+      "hungarian": "Ezt a mondatot végig tudom mondani.",
+      "transliteration": "Ezt a mondatot végig tudom mondani.",
+      "category": "Confidence",
+      "generated_at": "2026-12-26T06:45:38.994533"
     }
   ],
-  "last_updated": "2026-12-25T21:40:06.530345"
+  "last_updated": "2026-12-26T06:45:38.994536"
 }
