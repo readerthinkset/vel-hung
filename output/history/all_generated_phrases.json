@@ -28377,7 +28377,28 @@
       "transliteration": "Tarts szünetet, megérdemled",
       "category": "Positive Life",
       "generated_at": "2026-12-27T15:44:20.338777"
+    },
+    {
+      "english": "I need one ticket, please.",
+      "hungarian": "Egy jegyet kérek, legyen szíves.",
+      "transliteration": "Egy jegyet kérek, legyen szíves.",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T21:04:15.285425"
+    },
+    {
+      "english": "Give me two, not three.",
+      "hungarian": "Kettőt adj, ne hármat.",
+      "transliteration": "Kettőt adj, ne hármat.",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T21:04:15.285439"
+    },
+    {
+      "english": "Can I get three more minutes?",
+      "hungarian": "Kaphatok még három percet?",
+      "transliteration": "Kaphatok még három percet?",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T21:04:15.285444"
     }
   ],
-  "last_updated": "2026-12-27T15:44:20.338779"
+  "last_updated": "2026-12-27T21:04:15.285446"
 }
