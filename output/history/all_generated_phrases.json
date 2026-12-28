@@ -28398,7 +28398,28 @@
       "transliteration": "Kaphatok még három percet?",
       "category": "Numbers",
       "generated_at": "2026-12-27T21:04:15.285444"
+    },
+    {
+      "english": "Do it now, even if it’s scary.",
+      "hungarian": "Csak csináld most, még ha ijesztő is.",
+      "transliteration": "Csak csináld most, megg ha ijesztő is.",
+      "category": "Courage",
+      "generated_at": "2026-12-28T07:28:58.790635"
+    },
+    {
+      "english": "Stay calm, then take the next step.",
+      "hungarian": "Maradj nyugodt, aztán lépj egyet.",
+      "transliteration": "Maradj nyugodt, aztán lépj egyet.",
+      "category": "Courage",
+      "generated_at": "2026-12-28T07:28:58.790646"
+    },
+    {
+      "english": "It’s okay to be scared, go anyway.",
+      "hungarian": "Persze, hogy félsz, de menj tovább.",
+      "transliteration": "Persze, hogy félsz, de menj tovább.",
+      "category": "Courage",
+      "generated_at": "2026-12-28T07:28:58.790648"
     }
   ],
-  "last_updated": "2026-12-27T21:04:15.285446"
+  "last_updated": "2026-12-28T07:28:58.790650"
 }
