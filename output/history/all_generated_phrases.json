@@ -28419,7 +28419,28 @@
       "transliteration": "Persze, hogy félsz, de menj tovább.",
       "category": "Courage",
       "generated_at": "2026-12-28T07:28:58.790648"
+    },
+    {
+      "english": "Start, and keep your voice steady.",
+      "hungarian": "Kezdd el, és tartsd egyenesen.",
+      "transliteration": "Kezdd el, és tartsd egyenesen.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:30:03.604346"
+    },
+    {
+      "english": "Say it once more, a bit slower.",
+      "hungarian": "Mondd el még egyszer, kicsit lassabban.",
+      "transliteration": "Mondd el még egyszer, kicsit lassabban.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:30:03.604365"
+    },
+    {
+      "english": "Pause for a second, then continue.",
+      "hungarian": "Állj meg egy pillanatra, aztán tovább.",
+      "transliteration": "Állj meg egy pillanatra, aztán tovább.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:30:03.604366"
     }
   ],
-  "last_updated": "2026-12-28T07:28:58.790650"
+  "last_updated": "2026-12-28T19:30:03.604368"
 }
