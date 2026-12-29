@@ -28461,7 +28461,28 @@
       "transliteration": "Na, hogy áll a napod ma?",
       "category": "Greetings",
       "generated_at": "2026-12-29T00:49:43.671613"
+    },
+    {
+      "english": "Let’s practice this sentence together, now.",
+      "hungarian": "Gyakoroljuk ezt a mondatot együtt, most.",
+      "transliteration": "Gyakoroljuk ezt a mondatot egyt, most.",
+      "category": "Education",
+      "generated_at": "2026-12-29T07:43:58.173635"
+    },
+    {
+      "english": "Try it once, then say it again.",
+      "hungarian": "Próbáld ki egyszer, aztán mondd még egyszer.",
+      "transliteration": "Probáld ki egyszer, aztán mondd még egyszer.",
+      "category": "Education",
+      "generated_at": "2026-12-29T07:43:58.173649"
+    },
+    {
+      "english": "Where do you want to start?",
+      "hungarian": "Hol szeretnél kezdeni?",
+      "transliteration": "Hol szeretnél kezdeni?",
+      "category": "Education",
+      "generated_at": "2026-12-29T07:43:58.173651"
     }
   ],
-  "last_updated": "2026-12-29T00:49:43.671615"
+  "last_updated": "2026-12-29T07:43:58.173653"
 }
