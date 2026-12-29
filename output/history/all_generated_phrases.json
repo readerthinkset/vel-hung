@@ -28482,7 +28482,28 @@
       "transliteration": "Hol szeretnél kezdeni?",
       "category": "Education",
       "generated_at": "2026-12-29T07:43:58.173651"
+    },
+    {
+      "english": "I’m just looking around, thanks.",
+      "hungarian": "Csak nézelődöm, köszi.",
+      "transliteration": "Csak nézelődöm, köszi.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T16:50:28.123521"
+    },
+    {
+      "english": "Sorry, I didn’t catch that.",
+      "hungarian": "Bocsi, nem kaptam el.",
+      "transliteration": "Bocsi, nem kaptam el.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T16:50:28.123535"
+    },
+    {
+      "english": "No problem, take your time.",
+      "hungarian": "Semmi gond, nyugodtan.",
+      "transliteration": "Szemmi gond, nyugodtan.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T16:50:28.123537"
     }
   ],
-  "last_updated": "2026-12-29T07:43:58.173653"
+  "last_updated": "2026-12-29T16:50:28.123540"
 }
