@@ -28440,7 +28440,28 @@
       "transliteration": "Állj meg egy pillanatra, aztán tovább.",
       "category": "Directions",
       "generated_at": "2026-12-28T19:30:03.604366"
+    },
+    {
+      "english": "Hi, ready to say something in Hungarian?",
+      "hungarian": "Szia, mondjunk valamit magyarul?",
+      "transliteration": "Szia, mondjunk valamit magyarul?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T00:49:43.671585"
+    },
+    {
+      "english": "Hello, great to see you here again.",
+      "hungarian": "Szia, nagyon örülök, hogy itt vagy!",
+      "transliteration": "Szia, nagyon örülök, hogy itt vagy!",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T00:49:43.671611"
+    },
+    {
+      "english": "Hey, how’s your day going today?",
+      "hungarian": "Na, hogy áll a napod ma?",
+      "transliteration": "Na, hogy áll a napod ma?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T00:49:43.671613"
     }
   ],
-  "last_updated": "2026-12-28T19:30:03.604368"
+  "last_updated": "2026-12-29T00:49:43.671615"
 }
