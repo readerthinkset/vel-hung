@@ -28545,7 +28545,28 @@
       "transliteration": "Rád mindig számíthatok.",
       "category": "Friendship",
       "generated_at": "2026-12-30T07:22:23.804623"
+    },
+    {
+      "english": "Track your spending, right from today.",
+      "hungarian": "Kövesd a kiadásaidat, már ma.",
+      "transliteration": "Kö-vesd a ki-a-dai-do-at, már ma.",
+      "category": "Finance",
+      "generated_at": "2026-12-30T16:39:04.822297"
+    },
+    {
+      "english": "Know where your money goes.",
+      "hungarian": "Tudd, hová megy a pénzed.",
+      "transliteration": "Tudd, ho-va megy a pe-nyed.",
+      "category": "Finance",
+      "generated_at": "2026-12-30T16:39:04.822315"
+    },
+    {
+      "english": "Plan ahead, so surprises don't hit.",
+      "hungarian": "Előre tervezel, nem ér meglepetés.",
+      "transliteration": "Elő-re ter-vez-el, nem ér meg-le-pe-tés.",
+      "category": "Finance",
+      "generated_at": "2026-12-30T16:39:04.822317"
     }
   ],
-  "last_updated": "2026-12-30T07:22:23.804625"
+  "last_updated": "2026-12-30T16:39:04.822319"
 }
