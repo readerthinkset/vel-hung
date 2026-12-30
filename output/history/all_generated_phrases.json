@@ -28566,7 +28566,28 @@
       "transliteration": "Elő-re ter-vez-el, nem ér meg-le-pe-tés.",
       "category": "Finance",
       "generated_at": "2026-12-30T16:39:04.822317"
+    },
+    {
+      "english": "Joy is in the air, today.",
+      "hungarian": "A jókedv itt van a levegőben, ma.",
+      "transliteration": "De jókedv itt van a levegőben, ma",
+      "category": "Joy",
+      "generated_at": "2026-12-30T22:32:27.149937"
+    },
+    {
+      "english": "I can feel the good mood.",
+      "hungarian": "Érzem, hogy jó a hangulatom.",
+      "transliteration": "Érzem, hogy jó a hangulatom",
+      "category": "Joy",
+      "generated_at": "2026-12-30T22:32:27.149953"
+    },
+    {
+      "english": "Everything feels nicer than before.",
+      "hungarian": "Minden sokkal jobb érzés most.",
+      "transliteration": "Minden sokkal jobb érzés most",
+      "category": "Joy",
+      "generated_at": "2026-12-30T22:32:27.149954"
     }
   ],
-  "last_updated": "2026-12-30T16:39:04.822319"
+  "last_updated": "2026-12-30T22:32:27.149956"
 }
