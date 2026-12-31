@@ -28629,7 +28629,28 @@
       "transliteration": "Annak a kabátnak belül is vannak zsebei.",
       "category": "Clothes",
       "generated_at": "2026-12-31T16:50:32.265064"
+    },
+    {
+      "english": "I hit snooze once, then get up.",
+      "hungarian": "Még egyszer szól a szundi, aztán felkelek.",
+      "transliteration": "Még egyszer szól a szundi, aztán felkelek.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T22:17:10.429803"
+    },
+    {
+      "english": "I sit up, blinking a little.",
+      "hungarian": "Felülök, kicsit pislogok.",
+      "transliteration": "Felülök, kicsit pislogok.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T22:17:10.429818"
+    },
+    {
+      "english": "I stretch my arms over my head.",
+      "hungarian": "Kinyújtom a karom a fejem fölé.",
+      "transliteration": "Kinyújtom a karom a fejem fölé.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-31T22:17:10.429819"
     }
   ],
-  "last_updated": "2026-12-31T16:50:32.265066"
+  "last_updated": "2026-12-31T22:17:10.429821"
 }
