@@ -28608,7 +28608,28 @@
       "transliteration": "Mi csapat vagyunk, mindegy mi van.",
       "category": "Relationships",
       "generated_at": "2026-12-31T07:27:27.448273"
+    },
+    {
+      "english": "This hoodie looks great on me.",
+      "hungarian": "Ez a kapucnis pulcsi jól áll nekem.",
+      "transliteration": "Ez a kapucnis pulcsi jól áll nekem.",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T16:50:32.265045"
+    },
+    {
+      "english": "Her dress doesn’t wrinkle easily.",
+      "hungarian": "A ruhája nem gyűrődik könnyen.",
+      "transliteration": "A ruhája nem gyűrődik könnyen.",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T16:50:32.265062"
+    },
+    {
+      "english": "That coat has real pockets inside.",
+      "hungarian": "Annak a kabátnak belül is vannak zsebei.",
+      "transliteration": "Annak a kabátnak belül is vannak zsebei.",
+      "category": "Clothes",
+      "generated_at": "2026-12-31T16:50:32.265064"
     }
   ],
-  "last_updated": "2026-12-31T07:27:27.448274"
+  "last_updated": "2026-12-31T16:50:32.265066"
 }
