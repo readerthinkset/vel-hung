@@ -28734,7 +28734,28 @@
       "transliteration": "Terítsd szét az ujjaid, és lazíts.",
       "category": "Balance",
       "generated_at": "2027-01-02T07:14:21.568197"
+    },
+    {
+      "english": "The breeze cools my face now.",
+      "hungarian": "A szellő most hűsíti az arcomat.",
+      "transliteration": "A szellő most hűsíti az arcomat.",
+      "category": "Nature",
+      "generated_at": "2027-01-02T15:54:41.570598"
+    },
+    {
+      "english": "Leaves shimmer, then settle on grass.",
+      "hungarian": "A levelek megcsillannak, aztán leülnek a fűre.",
+      "transliteration": "A levelek megcsillannak, aztán leülnek a fűre.",
+      "category": "Nature",
+      "generated_at": "2027-01-02T15:54:41.570613"
+    },
+    {
+      "english": "The creek gurgles under the bridge.",
+      "hungarian": "A patak csobog a híd alatt.",
+      "transliteration": "A patak csobog a híd alatt.",
+      "category": "Nature",
+      "generated_at": "2027-01-02T15:54:41.570615"
     }
   ],
-  "last_updated": "2027-01-02T07:14:21.568199"
+  "last_updated": "2027-01-02T15:54:41.570617"
 }
